@@ -1,11 +1,11 @@
 {
   "name": "dsh-p5-theme",
-  "version": "1.4.8",
+  "version": "1.4.11",
   "private": true,
   "type": "module",
   "description": "P5主题dsh插件 · Joker、亚森、漫画气泡、日期刀光与全屏结算动画",
   "engines": {
-    "dsh": ">=0.2.2-rc.1 <0.3.0"
+    "dsh": ">=0.2.2-rc.1 <0.3.1"
   },
   "main": "./index.js",
   "exports": {
